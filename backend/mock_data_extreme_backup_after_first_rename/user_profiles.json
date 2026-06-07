@@ -1,0 +1,7346 @@
+[
+  {
+    "profile_id": "profile_wangjing_001",
+    "domain": "user_profile",
+    "label": "望京family画像1",
+    "home_area_id": "wangjing",
+    "audience": "family",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_wangjing_002",
+    "domain": "user_profile",
+    "label": "望京family画像2",
+    "home_area_id": "wangjing",
+    "audience": "family",
+    "party_size": 5,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_wangjing_003",
+    "domain": "user_profile",
+    "label": "望京friends画像3",
+    "home_area_id": "wangjing",
+    "audience": "friends",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_wangjing_004",
+    "domain": "user_profile",
+    "label": "望京friends画像4",
+    "home_area_id": "wangjing",
+    "audience": "friends",
+    "party_size": 7,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_wangjing_005",
+    "domain": "user_profile",
+    "label": "望京couple画像5",
+    "home_area_id": "wangjing",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_wangjing_006",
+    "domain": "user_profile",
+    "label": "望京couple画像6",
+    "home_area_id": "wangjing",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_wangjing_007",
+    "domain": "user_profile",
+    "label": "望京solo画像7",
+    "home_area_id": "wangjing",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_wangjing_008",
+    "domain": "user_profile",
+    "label": "望京solo画像8",
+    "home_area_id": "wangjing",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_wangjing_009",
+    "domain": "user_profile",
+    "label": "望京business画像9",
+    "home_area_id": "wangjing",
+    "audience": "business",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_sanlitun_010",
+    "domain": "user_profile",
+    "label": "三里屯family画像1",
+    "home_area_id": "sanlitun",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_sanlitun_011",
+    "domain": "user_profile",
+    "label": "三里屯family画像2",
+    "home_area_id": "sanlitun",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_sanlitun_012",
+    "domain": "user_profile",
+    "label": "三里屯friends画像3",
+    "home_area_id": "sanlitun",
+    "audience": "friends",
+    "party_size": 5,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_sanlitun_013",
+    "domain": "user_profile",
+    "label": "三里屯friends画像4",
+    "home_area_id": "sanlitun",
+    "audience": "friends",
+    "party_size": 6,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_sanlitun_014",
+    "domain": "user_profile",
+    "label": "三里屯couple画像5",
+    "home_area_id": "sanlitun",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_sanlitun_015",
+    "domain": "user_profile",
+    "label": "三里屯couple画像6",
+    "home_area_id": "sanlitun",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_sanlitun_016",
+    "domain": "user_profile",
+    "label": "三里屯solo画像7",
+    "home_area_id": "sanlitun",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_sanlitun_017",
+    "domain": "user_profile",
+    "label": "三里屯solo画像8",
+    "home_area_id": "sanlitun",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_sanlitun_018",
+    "domain": "user_profile",
+    "label": "三里屯business画像9",
+    "home_area_id": "sanlitun",
+    "audience": "business",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_chaoyang_park_019",
+    "domain": "user_profile",
+    "label": "朝阳公园family画像1",
+    "home_area_id": "chaoyang_park",
+    "audience": "family",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_chaoyang_park_020",
+    "domain": "user_profile",
+    "label": "朝阳公园family画像2",
+    "home_area_id": "chaoyang_park",
+    "audience": "family",
+    "party_size": 5,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_chaoyang_park_021",
+    "domain": "user_profile",
+    "label": "朝阳公园friends画像3",
+    "home_area_id": "chaoyang_park",
+    "audience": "friends",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_chaoyang_park_022",
+    "domain": "user_profile",
+    "label": "朝阳公园friends画像4",
+    "home_area_id": "chaoyang_park",
+    "audience": "friends",
+    "party_size": 7,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_chaoyang_park_023",
+    "domain": "user_profile",
+    "label": "朝阳公园couple画像5",
+    "home_area_id": "chaoyang_park",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_chaoyang_park_024",
+    "domain": "user_profile",
+    "label": "朝阳公园couple画像6",
+    "home_area_id": "chaoyang_park",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_chaoyang_park_025",
+    "domain": "user_profile",
+    "label": "朝阳公园solo画像7",
+    "home_area_id": "chaoyang_park",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_chaoyang_park_026",
+    "domain": "user_profile",
+    "label": "朝阳公园solo画像8",
+    "home_area_id": "chaoyang_park",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_chaoyang_park_027",
+    "domain": "user_profile",
+    "label": "朝阳公园business画像9",
+    "home_area_id": "chaoyang_park",
+    "audience": "business",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_guomao_028",
+    "domain": "user_profile",
+    "label": "国贸family画像1",
+    "home_area_id": "guomao",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_guomao_029",
+    "domain": "user_profile",
+    "label": "国贸family画像2",
+    "home_area_id": "guomao",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_guomao_030",
+    "domain": "user_profile",
+    "label": "国贸friends画像3",
+    "home_area_id": "guomao",
+    "audience": "friends",
+    "party_size": 5,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_guomao_031",
+    "domain": "user_profile",
+    "label": "国贸friends画像4",
+    "home_area_id": "guomao",
+    "audience": "friends",
+    "party_size": 6,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_guomao_032",
+    "domain": "user_profile",
+    "label": "国贸couple画像5",
+    "home_area_id": "guomao",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_guomao_033",
+    "domain": "user_profile",
+    "label": "国贸couple画像6",
+    "home_area_id": "guomao",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_guomao_034",
+    "domain": "user_profile",
+    "label": "国贸solo画像7",
+    "home_area_id": "guomao",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_guomao_035",
+    "domain": "user_profile",
+    "label": "国贸solo画像8",
+    "home_area_id": "guomao",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_guomao_036",
+    "domain": "user_profile",
+    "label": "国贸business画像9",
+    "home_area_id": "guomao",
+    "audience": "business",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_shuangjing_037",
+    "domain": "user_profile",
+    "label": "双井family画像1",
+    "home_area_id": "shuangjing",
+    "audience": "family",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_shuangjing_038",
+    "domain": "user_profile",
+    "label": "双井family画像2",
+    "home_area_id": "shuangjing",
+    "audience": "family",
+    "party_size": 5,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_shuangjing_039",
+    "domain": "user_profile",
+    "label": "双井friends画像3",
+    "home_area_id": "shuangjing",
+    "audience": "friends",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_shuangjing_040",
+    "domain": "user_profile",
+    "label": "双井friends画像4",
+    "home_area_id": "shuangjing",
+    "audience": "friends",
+    "party_size": 7,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_shuangjing_041",
+    "domain": "user_profile",
+    "label": "双井couple画像5",
+    "home_area_id": "shuangjing",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_shuangjing_042",
+    "domain": "user_profile",
+    "label": "双井couple画像6",
+    "home_area_id": "shuangjing",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_shuangjing_043",
+    "domain": "user_profile",
+    "label": "双井solo画像7",
+    "home_area_id": "shuangjing",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_shuangjing_044",
+    "domain": "user_profile",
+    "label": "双井solo画像8",
+    "home_area_id": "shuangjing",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_shuangjing_045",
+    "domain": "user_profile",
+    "label": "双井business画像9",
+    "home_area_id": "shuangjing",
+    "audience": "business",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_olympic_forest_046",
+    "domain": "user_profile",
+    "label": "奥森family画像1",
+    "home_area_id": "olympic_forest",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_olympic_forest_047",
+    "domain": "user_profile",
+    "label": "奥森family画像2",
+    "home_area_id": "olympic_forest",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_olympic_forest_048",
+    "domain": "user_profile",
+    "label": "奥森friends画像3",
+    "home_area_id": "olympic_forest",
+    "audience": "friends",
+    "party_size": 5,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_olympic_forest_049",
+    "domain": "user_profile",
+    "label": "奥森friends画像4",
+    "home_area_id": "olympic_forest",
+    "audience": "friends",
+    "party_size": 6,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_olympic_forest_050",
+    "domain": "user_profile",
+    "label": "奥森couple画像5",
+    "home_area_id": "olympic_forest",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_olympic_forest_051",
+    "domain": "user_profile",
+    "label": "奥森couple画像6",
+    "home_area_id": "olympic_forest",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_olympic_forest_052",
+    "domain": "user_profile",
+    "label": "奥森solo画像7",
+    "home_area_id": "olympic_forest",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_olympic_forest_053",
+    "domain": "user_profile",
+    "label": "奥森solo画像8",
+    "home_area_id": "olympic_forest",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_olympic_forest_054",
+    "domain": "user_profile",
+    "label": "奥森business画像9",
+    "home_area_id": "olympic_forest",
+    "audience": "business",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_zhongguancun_055",
+    "domain": "user_profile",
+    "label": "中关村family画像1",
+    "home_area_id": "zhongguancun",
+    "audience": "family",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_zhongguancun_056",
+    "domain": "user_profile",
+    "label": "中关村family画像2",
+    "home_area_id": "zhongguancun",
+    "audience": "family",
+    "party_size": 5,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_zhongguancun_057",
+    "domain": "user_profile",
+    "label": "中关村friends画像3",
+    "home_area_id": "zhongguancun",
+    "audience": "friends",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_zhongguancun_058",
+    "domain": "user_profile",
+    "label": "中关村friends画像4",
+    "home_area_id": "zhongguancun",
+    "audience": "friends",
+    "party_size": 7,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_zhongguancun_059",
+    "domain": "user_profile",
+    "label": "中关村couple画像5",
+    "home_area_id": "zhongguancun",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_zhongguancun_060",
+    "domain": "user_profile",
+    "label": "中关村couple画像6",
+    "home_area_id": "zhongguancun",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_zhongguancun_061",
+    "domain": "user_profile",
+    "label": "中关村solo画像7",
+    "home_area_id": "zhongguancun",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_zhongguancun_062",
+    "domain": "user_profile",
+    "label": "中关村solo画像8",
+    "home_area_id": "zhongguancun",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_zhongguancun_063",
+    "domain": "user_profile",
+    "label": "中关村business画像9",
+    "home_area_id": "zhongguancun",
+    "audience": "business",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_wudaokou_064",
+    "domain": "user_profile",
+    "label": "五道口family画像1",
+    "home_area_id": "wudaokou",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_wudaokou_065",
+    "domain": "user_profile",
+    "label": "五道口family画像2",
+    "home_area_id": "wudaokou",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_wudaokou_066",
+    "domain": "user_profile",
+    "label": "五道口friends画像3",
+    "home_area_id": "wudaokou",
+    "audience": "friends",
+    "party_size": 5,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_wudaokou_067",
+    "domain": "user_profile",
+    "label": "五道口friends画像4",
+    "home_area_id": "wudaokou",
+    "audience": "friends",
+    "party_size": 6,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_wudaokou_068",
+    "domain": "user_profile",
+    "label": "五道口couple画像5",
+    "home_area_id": "wudaokou",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_wudaokou_069",
+    "domain": "user_profile",
+    "label": "五道口couple画像6",
+    "home_area_id": "wudaokou",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_wudaokou_070",
+    "domain": "user_profile",
+    "label": "五道口solo画像7",
+    "home_area_id": "wudaokou",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_wudaokou_071",
+    "domain": "user_profile",
+    "label": "五道口solo画像8",
+    "home_area_id": "wudaokou",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_wudaokou_072",
+    "domain": "user_profile",
+    "label": "五道口business画像9",
+    "home_area_id": "wudaokou",
+    "audience": "business",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_xidan_073",
+    "domain": "user_profile",
+    "label": "西单family画像1",
+    "home_area_id": "xidan",
+    "audience": "family",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_xidan_074",
+    "domain": "user_profile",
+    "label": "西单family画像2",
+    "home_area_id": "xidan",
+    "audience": "family",
+    "party_size": 5,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_xidan_075",
+    "domain": "user_profile",
+    "label": "西单friends画像3",
+    "home_area_id": "xidan",
+    "audience": "friends",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_xidan_076",
+    "domain": "user_profile",
+    "label": "西单friends画像4",
+    "home_area_id": "xidan",
+    "audience": "friends",
+    "party_size": 7,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_xidan_077",
+    "domain": "user_profile",
+    "label": "西单couple画像5",
+    "home_area_id": "xidan",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_xidan_078",
+    "domain": "user_profile",
+    "label": "西单couple画像6",
+    "home_area_id": "xidan",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_xidan_079",
+    "domain": "user_profile",
+    "label": "西单solo画像7",
+    "home_area_id": "xidan",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_xidan_080",
+    "domain": "user_profile",
+    "label": "西单solo画像8",
+    "home_area_id": "xidan",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_xidan_081",
+    "domain": "user_profile",
+    "label": "西单business画像9",
+    "home_area_id": "xidan",
+    "audience": "business",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_qianmen_082",
+    "domain": "user_profile",
+    "label": "前门family画像1",
+    "home_area_id": "qianmen",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_qianmen_083",
+    "domain": "user_profile",
+    "label": "前门family画像2",
+    "home_area_id": "qianmen",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_qianmen_084",
+    "domain": "user_profile",
+    "label": "前门friends画像3",
+    "home_area_id": "qianmen",
+    "audience": "friends",
+    "party_size": 5,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_qianmen_085",
+    "domain": "user_profile",
+    "label": "前门friends画像4",
+    "home_area_id": "qianmen",
+    "audience": "friends",
+    "party_size": 6,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_qianmen_086",
+    "domain": "user_profile",
+    "label": "前门couple画像5",
+    "home_area_id": "qianmen",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_qianmen_087",
+    "domain": "user_profile",
+    "label": "前门couple画像6",
+    "home_area_id": "qianmen",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_qianmen_088",
+    "domain": "user_profile",
+    "label": "前门solo画像7",
+    "home_area_id": "qianmen",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_qianmen_089",
+    "domain": "user_profile",
+    "label": "前门solo画像8",
+    "home_area_id": "qianmen",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_qianmen_090",
+    "domain": "user_profile",
+    "label": "前门business画像9",
+    "home_area_id": "qianmen",
+    "audience": "business",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_houhai_091",
+    "domain": "user_profile",
+    "label": "后海family画像1",
+    "home_area_id": "houhai",
+    "audience": "family",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_houhai_092",
+    "domain": "user_profile",
+    "label": "后海family画像2",
+    "home_area_id": "houhai",
+    "audience": "family",
+    "party_size": 5,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_houhai_093",
+    "domain": "user_profile",
+    "label": "后海friends画像3",
+    "home_area_id": "houhai",
+    "audience": "friends",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_houhai_094",
+    "domain": "user_profile",
+    "label": "后海friends画像4",
+    "home_area_id": "houhai",
+    "audience": "friends",
+    "party_size": 7,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_houhai_095",
+    "domain": "user_profile",
+    "label": "后海couple画像5",
+    "home_area_id": "houhai",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_houhai_096",
+    "domain": "user_profile",
+    "label": "后海couple画像6",
+    "home_area_id": "houhai",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_houhai_097",
+    "domain": "user_profile",
+    "label": "后海solo画像7",
+    "home_area_id": "houhai",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_houhai_098",
+    "domain": "user_profile",
+    "label": "后海solo画像8",
+    "home_area_id": "houhai",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_houhai_099",
+    "domain": "user_profile",
+    "label": "后海business画像9",
+    "home_area_id": "houhai",
+    "audience": "business",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_tongzhou_canal_100",
+    "domain": "user_profile",
+    "label": "通州运河family画像1",
+    "home_area_id": "tongzhou_canal",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_tongzhou_canal_101",
+    "domain": "user_profile",
+    "label": "通州运河family画像2",
+    "home_area_id": "tongzhou_canal",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_tongzhou_canal_102",
+    "domain": "user_profile",
+    "label": "通州运河friends画像3",
+    "home_area_id": "tongzhou_canal",
+    "audience": "friends",
+    "party_size": 5,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_tongzhou_canal_103",
+    "domain": "user_profile",
+    "label": "通州运河friends画像4",
+    "home_area_id": "tongzhou_canal",
+    "audience": "friends",
+    "party_size": 6,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_tongzhou_canal_104",
+    "domain": "user_profile",
+    "label": "通州运河couple画像5",
+    "home_area_id": "tongzhou_canal",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_tongzhou_canal_105",
+    "domain": "user_profile",
+    "label": "通州运河couple画像6",
+    "home_area_id": "tongzhou_canal",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_tongzhou_canal_106",
+    "domain": "user_profile",
+    "label": "通州运河solo画像7",
+    "home_area_id": "tongzhou_canal",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_tongzhou_canal_107",
+    "domain": "user_profile",
+    "label": "通州运河solo画像8",
+    "home_area_id": "tongzhou_canal",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_tongzhou_canal_108",
+    "domain": "user_profile",
+    "label": "通州运河business画像9",
+    "home_area_id": "tongzhou_canal",
+    "audience": "business",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_universal_resort_109",
+    "domain": "user_profile",
+    "label": "环球度假区family画像1",
+    "home_area_id": "universal_resort",
+    "audience": "family",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_universal_resort_110",
+    "domain": "user_profile",
+    "label": "环球度假区family画像2",
+    "home_area_id": "universal_resort",
+    "audience": "family",
+    "party_size": 5,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_universal_resort_111",
+    "domain": "user_profile",
+    "label": "环球度假区friends画像3",
+    "home_area_id": "universal_resort",
+    "audience": "friends",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_universal_resort_112",
+    "domain": "user_profile",
+    "label": "环球度假区friends画像4",
+    "home_area_id": "universal_resort",
+    "audience": "friends",
+    "party_size": 7,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_universal_resort_113",
+    "domain": "user_profile",
+    "label": "环球度假区couple画像5",
+    "home_area_id": "universal_resort",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_universal_resort_114",
+    "domain": "user_profile",
+    "label": "环球度假区couple画像6",
+    "home_area_id": "universal_resort",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_universal_resort_115",
+    "domain": "user_profile",
+    "label": "环球度假区solo画像7",
+    "home_area_id": "universal_resort",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_universal_resort_116",
+    "domain": "user_profile",
+    "label": "环球度假区solo画像8",
+    "home_area_id": "universal_resort",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_universal_resort_117",
+    "domain": "user_profile",
+    "label": "环球度假区business画像9",
+    "home_area_id": "universal_resort",
+    "audience": "business",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_lize_118",
+    "domain": "user_profile",
+    "label": "丽泽family画像1",
+    "home_area_id": "lize",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_lize_119",
+    "domain": "user_profile",
+    "label": "丽泽family画像2",
+    "home_area_id": "lize",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_lize_120",
+    "domain": "user_profile",
+    "label": "丽泽friends画像3",
+    "home_area_id": "lize",
+    "audience": "friends",
+    "party_size": 5,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_lize_121",
+    "domain": "user_profile",
+    "label": "丽泽friends画像4",
+    "home_area_id": "lize",
+    "audience": "friends",
+    "party_size": 6,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_lize_122",
+    "domain": "user_profile",
+    "label": "丽泽couple画像5",
+    "home_area_id": "lize",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_lize_123",
+    "domain": "user_profile",
+    "label": "丽泽couple画像6",
+    "home_area_id": "lize",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_lize_124",
+    "domain": "user_profile",
+    "label": "丽泽solo画像7",
+    "home_area_id": "lize",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_lize_125",
+    "domain": "user_profile",
+    "label": "丽泽solo画像8",
+    "home_area_id": "lize",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_lize_126",
+    "domain": "user_profile",
+    "label": "丽泽business画像9",
+    "home_area_id": "lize",
+    "audience": "business",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_financial_street_127",
+    "domain": "user_profile",
+    "label": "金融街family画像1",
+    "home_area_id": "financial_street",
+    "audience": "family",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_financial_street_128",
+    "domain": "user_profile",
+    "label": "金融街family画像2",
+    "home_area_id": "financial_street",
+    "audience": "family",
+    "party_size": 5,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_financial_street_129",
+    "domain": "user_profile",
+    "label": "金融街friends画像3",
+    "home_area_id": "financial_street",
+    "audience": "friends",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_financial_street_130",
+    "domain": "user_profile",
+    "label": "金融街friends画像4",
+    "home_area_id": "financial_street",
+    "audience": "friends",
+    "party_size": 7,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_financial_street_131",
+    "domain": "user_profile",
+    "label": "金融街couple画像5",
+    "home_area_id": "financial_street",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_financial_street_132",
+    "domain": "user_profile",
+    "label": "金融街couple画像6",
+    "home_area_id": "financial_street",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_financial_street_133",
+    "domain": "user_profile",
+    "label": "金融街solo画像7",
+    "home_area_id": "financial_street",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_financial_street_134",
+    "domain": "user_profile",
+    "label": "金融街solo画像8",
+    "home_area_id": "financial_street",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_financial_street_135",
+    "domain": "user_profile",
+    "label": "金融街business画像9",
+    "home_area_id": "financial_street",
+    "audience": "business",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_yizhuang_136",
+    "domain": "user_profile",
+    "label": "亦庄family画像1",
+    "home_area_id": "yizhuang",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_yizhuang_137",
+    "domain": "user_profile",
+    "label": "亦庄family画像2",
+    "home_area_id": "yizhuang",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_yizhuang_138",
+    "domain": "user_profile",
+    "label": "亦庄friends画像3",
+    "home_area_id": "yizhuang",
+    "audience": "friends",
+    "party_size": 5,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_yizhuang_139",
+    "domain": "user_profile",
+    "label": "亦庄friends画像4",
+    "home_area_id": "yizhuang",
+    "audience": "friends",
+    "party_size": 6,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_yizhuang_140",
+    "domain": "user_profile",
+    "label": "亦庄couple画像5",
+    "home_area_id": "yizhuang",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_yizhuang_141",
+    "domain": "user_profile",
+    "label": "亦庄couple画像6",
+    "home_area_id": "yizhuang",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_yizhuang_142",
+    "domain": "user_profile",
+    "label": "亦庄solo画像7",
+    "home_area_id": "yizhuang",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_yizhuang_143",
+    "domain": "user_profile",
+    "label": "亦庄solo画像8",
+    "home_area_id": "yizhuang",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_yizhuang_144",
+    "domain": "user_profile",
+    "label": "亦庄business画像9",
+    "home_area_id": "yizhuang",
+    "audience": "business",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_wangfujing_145",
+    "domain": "user_profile",
+    "label": "王府井family画像1",
+    "home_area_id": "wangfujing",
+    "audience": "family",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_wangfujing_146",
+    "domain": "user_profile",
+    "label": "王府井family画像2",
+    "home_area_id": "wangfujing",
+    "audience": "family",
+    "party_size": 5,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_wangfujing_147",
+    "domain": "user_profile",
+    "label": "王府井friends画像3",
+    "home_area_id": "wangfujing",
+    "audience": "friends",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_wangfujing_148",
+    "domain": "user_profile",
+    "label": "王府井friends画像4",
+    "home_area_id": "wangfujing",
+    "audience": "friends",
+    "party_size": 7,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_wangfujing_149",
+    "domain": "user_profile",
+    "label": "王府井couple画像5",
+    "home_area_id": "wangfujing",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_wangfujing_150",
+    "domain": "user_profile",
+    "label": "王府井couple画像6",
+    "home_area_id": "wangfujing",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_wangfujing_151",
+    "domain": "user_profile",
+    "label": "王府井solo画像7",
+    "home_area_id": "wangfujing",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_wangfujing_152",
+    "domain": "user_profile",
+    "label": "王府井solo画像8",
+    "home_area_id": "wangfujing",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_wangfujing_153",
+    "domain": "user_profile",
+    "label": "王府井business画像9",
+    "home_area_id": "wangfujing",
+    "audience": "business",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_huaxi_live_154",
+    "domain": "user_profile",
+    "label": "华熙LIVEfamily画像1",
+    "home_area_id": "huaxi_live",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_huaxi_live_155",
+    "domain": "user_profile",
+    "label": "华熙LIVEfamily画像2",
+    "home_area_id": "huaxi_live",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_huaxi_live_156",
+    "domain": "user_profile",
+    "label": "华熙LIVEfriends画像3",
+    "home_area_id": "huaxi_live",
+    "audience": "friends",
+    "party_size": 5,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_huaxi_live_157",
+    "domain": "user_profile",
+    "label": "华熙LIVEfriends画像4",
+    "home_area_id": "huaxi_live",
+    "audience": "friends",
+    "party_size": 6,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_huaxi_live_158",
+    "domain": "user_profile",
+    "label": "华熙LIVEcouple画像5",
+    "home_area_id": "huaxi_live",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_huaxi_live_159",
+    "domain": "user_profile",
+    "label": "华熙LIVEcouple画像6",
+    "home_area_id": "huaxi_live",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_huaxi_live_160",
+    "domain": "user_profile",
+    "label": "华熙LIVEsolo画像7",
+    "home_area_id": "huaxi_live",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_huaxi_live_161",
+    "domain": "user_profile",
+    "label": "华熙LIVEsolo画像8",
+    "home_area_id": "huaxi_live",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_huaxi_live_162",
+    "domain": "user_profile",
+    "label": "华熙LIVEbusiness画像9",
+    "home_area_id": "huaxi_live",
+    "audience": "business",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_xihongmen_163",
+    "domain": "user_profile",
+    "label": "西红门family画像1",
+    "home_area_id": "xihongmen",
+    "audience": "family",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_xihongmen_164",
+    "domain": "user_profile",
+    "label": "西红门family画像2",
+    "home_area_id": "xihongmen",
+    "audience": "family",
+    "party_size": 5,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_xihongmen_165",
+    "domain": "user_profile",
+    "label": "西红门friends画像3",
+    "home_area_id": "xihongmen",
+    "audience": "friends",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_xihongmen_166",
+    "domain": "user_profile",
+    "label": "西红门friends画像4",
+    "home_area_id": "xihongmen",
+    "audience": "friends",
+    "party_size": 7,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_xihongmen_167",
+    "domain": "user_profile",
+    "label": "西红门couple画像5",
+    "home_area_id": "xihongmen",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_xihongmen_168",
+    "domain": "user_profile",
+    "label": "西红门couple画像6",
+    "home_area_id": "xihongmen",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_xihongmen_169",
+    "domain": "user_profile",
+    "label": "西红门solo画像7",
+    "home_area_id": "xihongmen",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_xihongmen_170",
+    "domain": "user_profile",
+    "label": "西红门solo画像8",
+    "home_area_id": "xihongmen",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_xihongmen_171",
+    "domain": "user_profile",
+    "label": "西红门business画像9",
+    "home_area_id": "xihongmen",
+    "audience": "business",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_happy_valley_172",
+    "domain": "user_profile",
+    "label": "欢乐谷family画像1",
+    "home_area_id": "happy_valley",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_happy_valley_173",
+    "domain": "user_profile",
+    "label": "欢乐谷family画像2",
+    "home_area_id": "happy_valley",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_happy_valley_174",
+    "domain": "user_profile",
+    "label": "欢乐谷friends画像3",
+    "home_area_id": "happy_valley",
+    "audience": "friends",
+    "party_size": 5,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_happy_valley_175",
+    "domain": "user_profile",
+    "label": "欢乐谷friends画像4",
+    "home_area_id": "happy_valley",
+    "audience": "friends",
+    "party_size": 6,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_happy_valley_176",
+    "domain": "user_profile",
+    "label": "欢乐谷couple画像5",
+    "home_area_id": "happy_valley",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_happy_valley_177",
+    "domain": "user_profile",
+    "label": "欢乐谷couple画像6",
+    "home_area_id": "happy_valley",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_happy_valley_178",
+    "domain": "user_profile",
+    "label": "欢乐谷solo画像7",
+    "home_area_id": "happy_valley",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_happy_valley_179",
+    "domain": "user_profile",
+    "label": "欢乐谷solo画像8",
+    "home_area_id": "happy_valley",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_happy_valley_180",
+    "domain": "user_profile",
+    "label": "欢乐谷business画像9",
+    "home_area_id": "happy_valley",
+    "audience": "business",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_songzhuang_181",
+    "domain": "user_profile",
+    "label": "宋庄family画像1",
+    "home_area_id": "songzhuang",
+    "audience": "family",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_songzhuang_182",
+    "domain": "user_profile",
+    "label": "宋庄family画像2",
+    "home_area_id": "songzhuang",
+    "audience": "family",
+    "party_size": 5,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_songzhuang_183",
+    "domain": "user_profile",
+    "label": "宋庄friends画像3",
+    "home_area_id": "songzhuang",
+    "audience": "friends",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_songzhuang_184",
+    "domain": "user_profile",
+    "label": "宋庄friends画像4",
+    "home_area_id": "songzhuang",
+    "audience": "friends",
+    "party_size": 7,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_songzhuang_185",
+    "domain": "user_profile",
+    "label": "宋庄couple画像5",
+    "home_area_id": "songzhuang",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_songzhuang_186",
+    "domain": "user_profile",
+    "label": "宋庄couple画像6",
+    "home_area_id": "songzhuang",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_songzhuang_187",
+    "domain": "user_profile",
+    "label": "宋庄solo画像7",
+    "home_area_id": "songzhuang",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_songzhuang_188",
+    "domain": "user_profile",
+    "label": "宋庄solo画像8",
+    "home_area_id": "songzhuang",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_songzhuang_189",
+    "domain": "user_profile",
+    "label": "宋庄business画像9",
+    "home_area_id": "songzhuang",
+    "audience": "business",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_blue_harbor_190",
+    "domain": "user_profile",
+    "label": "蓝色港湾family画像1",
+    "home_area_id": "blue_harbor",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_blue_harbor_191",
+    "domain": "user_profile",
+    "label": "蓝色港湾family画像2",
+    "home_area_id": "blue_harbor",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_blue_harbor_192",
+    "domain": "user_profile",
+    "label": "蓝色港湾friends画像3",
+    "home_area_id": "blue_harbor",
+    "audience": "friends",
+    "party_size": 5,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_blue_harbor_193",
+    "domain": "user_profile",
+    "label": "蓝色港湾friends画像4",
+    "home_area_id": "blue_harbor",
+    "audience": "friends",
+    "party_size": 6,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_blue_harbor_194",
+    "domain": "user_profile",
+    "label": "蓝色港湾couple画像5",
+    "home_area_id": "blue_harbor",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_blue_harbor_195",
+    "domain": "user_profile",
+    "label": "蓝色港湾couple画像6",
+    "home_area_id": "blue_harbor",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_blue_harbor_196",
+    "domain": "user_profile",
+    "label": "蓝色港湾solo画像7",
+    "home_area_id": "blue_harbor",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_blue_harbor_197",
+    "domain": "user_profile",
+    "label": "蓝色港湾solo画像8",
+    "home_area_id": "blue_harbor",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_blue_harbor_198",
+    "domain": "user_profile",
+    "label": "蓝色港湾business画像9",
+    "home_area_id": "blue_harbor",
+    "audience": "business",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_art_798_199",
+    "domain": "user_profile",
+    "label": "798艺术区family画像1",
+    "home_area_id": "art_798",
+    "audience": "family",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_art_798_200",
+    "domain": "user_profile",
+    "label": "798艺术区family画像2",
+    "home_area_id": "art_798",
+    "audience": "family",
+    "party_size": 5,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_art_798_201",
+    "domain": "user_profile",
+    "label": "798艺术区friends画像3",
+    "home_area_id": "art_798",
+    "audience": "friends",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_art_798_202",
+    "domain": "user_profile",
+    "label": "798艺术区friends画像4",
+    "home_area_id": "art_798",
+    "audience": "friends",
+    "party_size": 7,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_art_798_203",
+    "domain": "user_profile",
+    "label": "798艺术区couple画像5",
+    "home_area_id": "art_798",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_art_798_204",
+    "domain": "user_profile",
+    "label": "798艺术区couple画像6",
+    "home_area_id": "art_798",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_art_798_205",
+    "domain": "user_profile",
+    "label": "798艺术区solo画像7",
+    "home_area_id": "art_798",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_art_798_206",
+    "domain": "user_profile",
+    "label": "798艺术区solo画像8",
+    "home_area_id": "art_798",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_art_798_207",
+    "domain": "user_profile",
+    "label": "798艺术区business画像9",
+    "home_area_id": "art_798",
+    "audience": "business",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  },
+  {
+    "profile_id": "profile_shougang_park_208",
+    "domain": "user_profile",
+    "label": "首钢园family画像1",
+    "home_area_id": "shougang_park",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "family_release",
+      "child_learning",
+      "parent_child_craft"
+    ]
+  },
+  {
+    "profile_id": "profile_shougang_park_209",
+    "domain": "user_profile",
+    "label": "首钢园family画像2",
+    "home_area_id": "shougang_park",
+    "audience": "family",
+    "party_size": 4,
+    "budget_band": "mid_high",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "family_full_day",
+      "one_stop_inside",
+      "overnight_recovery"
+    ]
+  },
+  {
+    "profile_id": "profile_shougang_park_210",
+    "domain": "user_profile",
+    "label": "首钢园friends画像3",
+    "home_area_id": "shougang_park",
+    "audience": "friends",
+    "party_size": 5,
+    "budget_band": "mid",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "friends_fun",
+      "team_building",
+      "after_ktv_food"
+    ]
+  },
+  {
+    "profile_id": "profile_shougang_park_211",
+    "domain": "user_profile",
+    "label": "首钢园friends画像4",
+    "home_area_id": "shougang_park",
+    "audience": "friends",
+    "party_size": 6,
+    "budget_band": "low",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "low_budget_friends",
+      "fast_fill_hunger",
+      "night_group"
+    ]
+  },
+  {
+    "profile_id": "profile_shougang_park_212",
+    "domain": "user_profile",
+    "label": "首钢园couple画像5",
+    "home_area_id": "shougang_park",
+    "audience": "couple",
+    "party_size": 3,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "art_date",
+      "date_chat",
+      "date_walk"
+    ]
+  },
+  {
+    "profile_id": "profile_shougang_park_213",
+    "domain": "user_profile",
+    "label": "首钢园couple画像6",
+    "home_area_id": "shougang_park",
+    "audience": "couple",
+    "party_size": 2,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ],
+    "must_avoid_trap_tags": [
+      "queue_spike",
+      "late_finish",
+      "minimum_spend"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "date_gift",
+      "show_after_stay",
+      "date_hands_on"
+    ]
+  },
+  {
+    "profile_id": "profile_shougang_park_214",
+    "domain": "user_profile",
+    "label": "首钢园solo画像7",
+    "home_area_id": "shougang_park",
+    "audience": "solo",
+    "party_size": 2,
+    "budget_band": "low",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ],
+    "must_avoid_trap_tags": [
+      "rain_cancel",
+      "stairs_only",
+      "height_limit"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "high",
+    "evaluation_intents": [
+      "quiet_half_day",
+      "remote_work",
+      "short_rest"
+    ]
+  },
+  {
+    "profile_id": "profile_shougang_park_215",
+    "domain": "user_profile",
+    "label": "首钢园solo画像8",
+    "home_area_id": "shougang_park",
+    "audience": "solo",
+    "party_size": 1,
+    "budget_band": "mid",
+    "indoor_preference": "no_preference",
+    "focus_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ],
+    "must_avoid_trap_tags": [
+      "crowd_noise",
+      "oil_heavy",
+      "package_not_split"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "low",
+    "evaluation_intents": [
+      "citywalk_photo",
+      "dessert_checkin",
+      "quick_fun"
+    ]
+  },
+  {
+    "profile_id": "profile_shougang_park_216",
+    "domain": "user_profile",
+    "label": "首钢园business画像9",
+    "home_area_id": "shougang_park",
+    "audience": "business",
+    "party_size": 3,
+    "budget_band": "mid_high",
+    "indoor_preference": "indoor",
+    "focus_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ],
+    "must_avoid_trap_tags": [
+      "deposit_high",
+      "cleaning_fee_extra",
+      "late_night_gap"
+    ],
+    "target_domains": [
+      "tour",
+      "food",
+      "stay",
+      "travel",
+      "shopping",
+      "entertainment"
+    ],
+    "risk_tolerance": "mid",
+    "evaluation_intents": [
+      "business_meal",
+      "late_arrival",
+      "business_trip"
+    ]
+  }
+]

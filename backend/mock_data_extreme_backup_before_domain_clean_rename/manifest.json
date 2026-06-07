@@ -1,0 +1,155 @@
+{
+  "dataset_id": "extreme_mock_catalog_v1",
+  "seed": 20260602,
+  "version": "1.0.0",
+  "generated_at": "2026-06-02",
+  "total_records": 11256,
+  "domain_counts": {
+    "tour": 2160,
+    "food": 1920,
+    "stay": 720,
+    "travel": 2880,
+    "shopping": 1344,
+    "entertainment": 1728,
+    "user_profile": 216,
+    "weather": 288
+  },
+  "subtype_counts": {
+    "tour": {
+      "activity": 432,
+      "venue": 432,
+      "scenic": 432,
+      "exhibition": 432,
+      "theme_park": 432
+    },
+    "food": {
+      "restaurant": 480,
+      "snack": 480,
+      "cafe_dessert": 480,
+      "late_night": 480
+    },
+    "stay": {
+      "hotel": 240,
+      "homestay": 240,
+      "hourly_room": 240
+    },
+    "travel": {
+      "taxi": 576,
+      "subway": 576,
+      "walking": 576,
+      "cycling": 576,
+      "mixed": 576
+    },
+    "shopping": {
+      "mall": 336,
+      "specialty": 336,
+      "gift": 336,
+      "supermarket": 336
+    },
+    "entertainment": {
+      "escape_room": 288,
+      "script_kill": 288,
+      "board_game": 288,
+      "ktv": 288,
+      "arcade": 288,
+      "diy": 288
+    }
+  },
+  "area_count": 24,
+  "exception_rule_count": 240,
+  "scenario_bundle_count": 120,
+  "combo_counts": {
+    "all_green": 24,
+    "single_tight": 24,
+    "single_sold_out": 24,
+    "double_full": 24,
+    "full_chain_failure": 24
+  },
+  "top_trap_tags": [
+    [
+      "route_detour",
+      1728
+    ],
+    [
+      "queue_spike",
+      1560
+    ],
+    [
+      "subway_exit_crowded",
+      576
+    ],
+    [
+      "surge_pricing",
+      576
+    ],
+    [
+      "late_night_gap",
+      576
+    ],
+    [
+      "bike_dock_empty",
+      576
+    ],
+    [
+      "rain_unsuitable",
+      576
+    ],
+    [
+      "delivery_delay",
+      504
+    ],
+    [
+      "peak_noise",
+      456
+    ],
+    [
+      "coupon_threshold",
+      432
+    ],
+    [
+      "stairs_only",
+      408
+    ],
+    [
+      "signature_sold_out",
+      288
+    ],
+    [
+      "kitchen_close_early",
+      288
+    ],
+    [
+      "minimum_spend",
+      288
+    ],
+    [
+      "coupon_unfriendly",
+      288
+    ],
+    [
+      "cash_only",
+      288
+    ],
+    [
+      "seasonal_stock_low",
+      288
+    ],
+    [
+      "line_no_seats",
+      288
+    ],
+    [
+      "portion_small",
+      288
+    ],
+    [
+      "delivery_none",
+      288
+    ]
+  ],
+  "coverage_notes": [
+    "All physical domains carry evaluation_intents and trap_tags.",
+    "Scenario bundles bind explicit entity IDs, weather IDs, and user profile IDs.",
+    "Exception rules cover tour/food/stay/travel/shopping/entertainment."
+  ]
+}

@@ -1,0 +1,51 @@
+# Dependencies
+node_modules/
+frontend/node_modules/
+
+# Frontend build output
+.next/
+frontend/.next/
+out/
+frontend/out/
+dist/
+coverage/
+frontend/tsconfig.tsbuildinfo
+
+# Python cache and virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.venv/
+venv/
+backend/.venv/
+
+# Local runtime data and logs
+*.log
+*.err.log
+backend/.runtime/
+backend/*.log
+backend/*.err.log
+
+# Local environment files
+.env
+.env.*
+!.env.example
+backend/.env
+backend/.env.*
+!backend/.env.example
+frontend/.env.local
+frontend/.env*.local
+
+# Tooling and temporary files
+.playwright-cli/
+tmp/
+tmp-*/
+audit-repeat*.json
+diagrams/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

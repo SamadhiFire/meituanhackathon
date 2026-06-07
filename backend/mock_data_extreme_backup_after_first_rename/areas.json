@@ -1,0 +1,362 @@
+[
+  {
+    "area_id": "wangjing",
+    "area_name": "望京",
+    "district": "朝阳",
+    "lat": 40.0012,
+    "lng": 116.4743,
+    "style_tags": [
+      "family",
+      "office",
+      "mall"
+    ],
+    "domain": "area",
+    "business_zone": "望京",
+    "ring_hint": "east_core"
+  },
+  {
+    "area_id": "sanlitun",
+    "area_name": "三里屯",
+    "district": "朝阳",
+    "lat": 39.9337,
+    "lng": 116.4551,
+    "style_tags": [
+      "nightlife",
+      "trendy",
+      "date"
+    ],
+    "domain": "area",
+    "business_zone": "三里屯",
+    "ring_hint": "central"
+  },
+  {
+    "area_id": "chaoyang_park",
+    "area_name": "朝阳公园",
+    "district": "朝阳",
+    "lat": 39.9438,
+    "lng": 116.4864,
+    "style_tags": [
+      "outdoor",
+      "family",
+      "date"
+    ],
+    "domain": "area",
+    "business_zone": "朝阳公园",
+    "ring_hint": "east_core"
+  },
+  {
+    "area_id": "guomao",
+    "area_name": "国贸",
+    "district": "朝阳",
+    "lat": 39.9147,
+    "lng": 116.4605,
+    "style_tags": [
+      "business",
+      "hotel",
+      "premium"
+    ],
+    "domain": "area",
+    "business_zone": "国贸",
+    "ring_hint": "central"
+  },
+  {
+    "area_id": "shuangjing",
+    "area_name": "双井",
+    "district": "朝阳",
+    "lat": 39.8937,
+    "lng": 116.4618,
+    "style_tags": [
+      "residential",
+      "food",
+      "nightlife"
+    ],
+    "domain": "area",
+    "business_zone": "双井",
+    "ring_hint": "central"
+  },
+  {
+    "area_id": "olympic_forest",
+    "area_name": "奥森",
+    "district": "朝阳",
+    "lat": 40.0254,
+    "lng": 116.3975,
+    "style_tags": [
+      "park",
+      "sports",
+      "family"
+    ],
+    "domain": "area",
+    "business_zone": "奥森",
+    "ring_hint": "central"
+  },
+  {
+    "area_id": "zhongguancun",
+    "area_name": "中关村",
+    "district": "海淀",
+    "lat": 39.9839,
+    "lng": 116.3154,
+    "style_tags": [
+      "campus",
+      "tech",
+      "mall"
+    ],
+    "domain": "area",
+    "business_zone": "中关村",
+    "ring_hint": "west_core"
+  },
+  {
+    "area_id": "wudaokou",
+    "area_name": "五道口",
+    "district": "海淀",
+    "lat": 39.9929,
+    "lng": 116.3378,
+    "style_tags": [
+      "student",
+      "nightlife",
+      "budget"
+    ],
+    "domain": "area",
+    "business_zone": "五道口",
+    "ring_hint": "west_core"
+  },
+  {
+    "area_id": "xidan",
+    "area_name": "西单",
+    "district": "西城",
+    "lat": 39.9089,
+    "lng": 116.3743,
+    "style_tags": [
+      "shopping",
+      "mall",
+      "central"
+    ],
+    "domain": "area",
+    "business_zone": "西单",
+    "ring_hint": "west_core"
+  },
+  {
+    "area_id": "qianmen",
+    "area_name": "前门",
+    "district": "东城",
+    "lat": 39.8997,
+    "lng": 116.3974,
+    "style_tags": [
+      "tourism",
+      "heritage",
+      "snack"
+    ],
+    "domain": "area",
+    "business_zone": "前门",
+    "ring_hint": "central"
+  },
+  {
+    "area_id": "houhai",
+    "area_name": "后海",
+    "district": "西城",
+    "lat": 39.9424,
+    "lng": 116.3863,
+    "style_tags": [
+      "nightlife",
+      "citywalk",
+      "music"
+    ],
+    "domain": "area",
+    "business_zone": "后海",
+    "ring_hint": "central"
+  },
+  {
+    "area_id": "tongzhou_canal",
+    "area_name": "通州运河",
+    "district": "通州",
+    "lat": 39.9027,
+    "lng": 116.6833,
+    "style_tags": [
+      "family",
+      "outdoor",
+      "weekend"
+    ],
+    "domain": "area",
+    "business_zone": "通州运河",
+    "ring_hint": "east_outer"
+  },
+  {
+    "area_id": "universal_resort",
+    "area_name": "环球度假区",
+    "district": "通州",
+    "lat": 39.8521,
+    "lng": 116.6739,
+    "style_tags": [
+      "theme_park",
+      "family",
+      "premium"
+    ],
+    "domain": "area",
+    "business_zone": "环球度假区",
+    "ring_hint": "east_outer"
+  },
+  {
+    "area_id": "lize",
+    "area_name": "丽泽",
+    "district": "丰台",
+    "lat": 39.8781,
+    "lng": 116.3218,
+    "style_tags": [
+      "business",
+      "new_area",
+      "hotel"
+    ],
+    "domain": "area",
+    "business_zone": "丽泽",
+    "ring_hint": "west_core"
+  },
+  {
+    "area_id": "financial_street",
+    "area_name": "金融街",
+    "district": "西城",
+    "lat": 39.9207,
+    "lng": 116.3565,
+    "style_tags": [
+      "business",
+      "quiet",
+      "hotel"
+    ],
+    "domain": "area",
+    "business_zone": "金融街",
+    "ring_hint": "west_core"
+  },
+  {
+    "area_id": "yizhuang",
+    "area_name": "亦庄",
+    "district": "大兴",
+    "lat": 39.8042,
+    "lng": 116.5062,
+    "style_tags": [
+      "tech",
+      "family",
+      "residential"
+    ],
+    "domain": "area",
+    "business_zone": "亦庄",
+    "ring_hint": "east_core"
+  },
+  {
+    "area_id": "wangfujing",
+    "area_name": "王府井",
+    "district": "东城",
+    "lat": 39.9154,
+    "lng": 116.4111,
+    "style_tags": [
+      "tourism",
+      "shopping",
+      "central"
+    ],
+    "domain": "area",
+    "business_zone": "王府井",
+    "ring_hint": "central"
+  },
+  {
+    "area_id": "huaxi_live",
+    "area_name": "华熙LIVE",
+    "district": "海淀",
+    "lat": 39.9057,
+    "lng": 116.2778,
+    "style_tags": [
+      "show",
+      "sports",
+      "nightlife"
+    ],
+    "domain": "area",
+    "business_zone": "华熙LIVE",
+    "ring_hint": "west_outer"
+  },
+  {
+    "area_id": "xihongmen",
+    "area_name": "西红门",
+    "district": "大兴",
+    "lat": 39.7972,
+    "lng": 116.3274,
+    "style_tags": [
+      "mall",
+      "family",
+      "large_parking"
+    ],
+    "domain": "area",
+    "business_zone": "西红门",
+    "ring_hint": "west_core"
+  },
+  {
+    "area_id": "happy_valley",
+    "area_name": "欢乐谷",
+    "district": "朝阳",
+    "lat": 39.8734,
+    "lng": 116.5001,
+    "style_tags": [
+      "theme_park",
+      "young",
+      "queue"
+    ],
+    "domain": "area",
+    "business_zone": "欢乐谷",
+    "ring_hint": "east_core"
+  },
+  {
+    "area_id": "songzhuang",
+    "area_name": "宋庄",
+    "district": "通州",
+    "lat": 39.9781,
+    "lng": 116.7108,
+    "style_tags": [
+      "art",
+      "diy",
+      "weekend"
+    ],
+    "domain": "area",
+    "business_zone": "宋庄",
+    "ring_hint": "east_outer"
+  },
+  {
+    "area_id": "blue_harbor",
+    "area_name": "蓝色港湾",
+    "district": "朝阳",
+    "lat": 39.9485,
+    "lng": 116.4747,
+    "style_tags": [
+      "date",
+      "shopping",
+      "pet"
+    ],
+    "domain": "area",
+    "business_zone": "蓝色港湾",
+    "ring_hint": "east_core"
+  },
+  {
+    "area_id": "art_798",
+    "area_name": "798艺术区",
+    "district": "朝阳",
+    "lat": 39.9851,
+    "lng": 116.4967,
+    "style_tags": [
+      "art",
+      "citywalk",
+      "cafe"
+    ],
+    "domain": "area",
+    "business_zone": "798艺术区",
+    "ring_hint": "east_core"
+  },
+  {
+    "area_id": "shougang_park",
+    "area_name": "首钢园",
+    "district": "石景山",
+    "lat": 39.9127,
+    "lng": 116.1654,
+    "style_tags": [
+      "industrial",
+      "sports",
+      "weekend"
+    ],
+    "domain": "area",
+    "business_zone": "首钢园",
+    "ring_hint": "west_outer"
+  }
+]

@@ -1,0 +1,6218 @@
+[
+  {
+    "weather_id": "weather_sunny_wangjing_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 21,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "wangjing",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_sanlitun_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 22,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "sanlitun",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_chaoyang_park_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 23,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "chaoyang_park",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_guomao_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 21,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "guomao",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_shuangjing_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 22,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "shuangjing",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_olympic_forest_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 23,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "olympic_forest",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_zhongguancun_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 21,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "zhongguancun",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_wudaokou_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 22,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "wudaokou",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_xidan_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 23,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "xidan",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_qianmen_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 21,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "qianmen",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_houhai_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 22,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "houhai",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_tongzhou_canal_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 23,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "tongzhou_canal",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_universal_resort_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 21,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "universal_resort",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_lize_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 22,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "lize",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_financial_street_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 23,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "financial_street",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_yizhuang_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 21,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "yizhuang",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_wangfujing_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 22,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "wangfujing",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_huaxi_live_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 23,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "huaxi_live",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_xihongmen_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 21,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "xihongmen",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_happy_valley_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 22,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "happy_valley",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_songzhuang_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 23,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "songzhuang",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_blue_harbor_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 21,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "blue_harbor",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_art_798_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 22,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "art_798",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_sunny_shougang_park_01",
+    "domain": "weather",
+    "condition": "sunny",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 23,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.05,
+    "travel_penalty": 0.0,
+    "area_bias_id": "shougang_park",
+    "blocked_tags": [
+      "heat_exhaustion"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_wangjing_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 18,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "wangjing",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_sanlitun_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 19,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "sanlitun",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_chaoyang_park_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 20,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "chaoyang_park",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_guomao_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 18,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "guomao",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_shuangjing_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 19,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "shuangjing",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_olympic_forest_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 20,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "olympic_forest",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_zhongguancun_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 18,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "zhongguancun",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_wudaokou_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 19,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "wudaokou",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_xidan_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 20,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "xidan",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_qianmen_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 18,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "qianmen",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_houhai_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 19,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "houhai",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_tongzhou_canal_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 20,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "tongzhou_canal",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_universal_resort_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 18,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "universal_resort",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_lize_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 19,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "lize",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_financial_street_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 20,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "financial_street",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_yizhuang_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 18,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "yizhuang",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_wangfujing_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 19,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "wangfujing",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_huaxi_live_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 20,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "huaxi_live",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_xihongmen_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 18,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "xihongmen",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_happy_valley_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 19,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "happy_valley",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_songzhuang_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 20,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "songzhuang",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_blue_harbor_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 18,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "blue_harbor",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_art_798_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 19,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "art_798",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cloudy_shougang_park_02",
+    "domain": "weather",
+    "condition": "cloudy",
+    "season": "spring",
+    "time_bucket": "afternoon",
+    "temperature_c": 20,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.08,
+    "travel_penalty": 0.0,
+    "area_bias_id": "shougang_park",
+    "blocked_tags": [],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_wangjing_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 23,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "wangjing",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_sanlitun_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 24,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "sanlitun",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_chaoyang_park_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 25,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "chaoyang_park",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_guomao_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 23,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "guomao",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_shuangjing_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 24,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "shuangjing",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_olympic_forest_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 25,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "olympic_forest",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_zhongguancun_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 23,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "zhongguancun",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_wudaokou_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 24,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "wudaokou",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_xidan_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 25,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "xidan",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_qianmen_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 23,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "qianmen",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_houhai_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 24,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "houhai",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_tongzhou_canal_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 25,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "tongzhou_canal",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_universal_resort_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 23,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "universal_resort",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_lize_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 24,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "lize",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_financial_street_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 25,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "financial_street",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_yizhuang_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 23,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "yizhuang",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_wangfujing_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 24,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "wangfujing",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_huaxi_live_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 25,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "huaxi_live",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_xihongmen_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 23,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "xihongmen",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_happy_valley_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 24,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "happy_valley",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_songzhuang_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 25,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "songzhuang",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_blue_harbor_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 23,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "blue_harbor",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_art_798_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 24,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "art_798",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_light_rain_shougang_park_03",
+    "domain": "weather",
+    "condition": "light_rain",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 25,
+    "precipitation_mm": 4,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.35,
+    "travel_penalty": 0.12,
+    "area_bias_id": "shougang_park",
+    "blocked_tags": [
+      "rain_cancel",
+      "only_outdoor_seat"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_wangjing_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 20,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "wangjing",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_sanlitun_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 21,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "sanlitun",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_chaoyang_park_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 22,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "chaoyang_park",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_guomao_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 20,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "guomao",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_shuangjing_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 21,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "shuangjing",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_olympic_forest_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 22,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "olympic_forest",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_zhongguancun_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 20,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "zhongguancun",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_wudaokou_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 21,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "wudaokou",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_xidan_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 22,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "xidan",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_qianmen_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 20,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "qianmen",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_houhai_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 21,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "houhai",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_tongzhou_canal_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 22,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "tongzhou_canal",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_universal_resort_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 20,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "universal_resort",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_lize_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 21,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "lize",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_financial_street_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 22,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "financial_street",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_yizhuang_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 20,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "yizhuang",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_wangfujing_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 21,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "wangfujing",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_huaxi_live_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 22,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "huaxi_live",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_xihongmen_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 20,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "xihongmen",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_happy_valley_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 21,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "happy_valley",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_songzhuang_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 22,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "songzhuang",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_blue_harbor_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 20,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "blue_harbor",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_art_798_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 21,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "art_798",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heavy_rain_shougang_park_04",
+    "domain": "weather",
+    "condition": "heavy_rain",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 22,
+    "precipitation_mm": 16,
+    "wind_level": "high",
+    "outdoor_penalty": 0.7,
+    "travel_penalty": 0.3,
+    "area_bias_id": "shougang_park",
+    "blocked_tags": [
+      "rain_cancel",
+      "weather_shutdown",
+      "rain_unsuitable"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_wangjing_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 21,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "wangjing",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_sanlitun_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 22,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "sanlitun",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_chaoyang_park_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 23,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "chaoyang_park",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_guomao_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 21,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "guomao",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_shuangjing_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 22,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "shuangjing",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_olympic_forest_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 23,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "olympic_forest",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_zhongguancun_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 21,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "zhongguancun",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_wudaokou_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 22,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "wudaokou",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_xidan_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 23,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "xidan",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_qianmen_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 21,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "qianmen",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_houhai_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 22,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "houhai",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_tongzhou_canal_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 23,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "tongzhou_canal",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_universal_resort_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 21,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "universal_resort",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_lize_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 22,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "lize",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_financial_street_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 23,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "financial_street",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_yizhuang_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 21,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "yizhuang",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_wangfujing_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 22,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "wangfujing",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_huaxi_live_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 23,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "huaxi_live",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_xihongmen_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 21,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "xihongmen",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_happy_valley_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 22,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "happy_valley",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_songzhuang_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 23,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "songzhuang",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_blue_harbor_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 21,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "blue_harbor",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_art_798_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 22,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "art_798",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_thunderstorm_shougang_park_05",
+    "domain": "weather",
+    "condition": "thunderstorm",
+    "season": "summer",
+    "time_bucket": "evening",
+    "temperature_c": 23,
+    "precipitation_mm": 25,
+    "wind_level": "high",
+    "outdoor_penalty": 0.95,
+    "travel_penalty": 0.45,
+    "area_bias_id": "shougang_park",
+    "blocked_tags": [
+      "weather_shutdown",
+      "rain_unsuitable",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_wangjing_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 34,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "wangjing",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_sanlitun_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 35,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "sanlitun",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_chaoyang_park_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 36,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "chaoyang_park",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_guomao_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 34,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "guomao",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_shuangjing_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 35,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "shuangjing",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_olympic_forest_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 36,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "olympic_forest",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_zhongguancun_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 34,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "zhongguancun",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_wudaokou_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 35,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "wudaokou",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_xidan_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 36,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "xidan",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_qianmen_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 34,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "qianmen",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_houhai_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 35,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "houhai",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_tongzhou_canal_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 36,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "tongzhou_canal",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_universal_resort_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 34,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "universal_resort",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_lize_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 35,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "lize",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_financial_street_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 36,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "financial_street",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_yizhuang_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 34,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "yizhuang",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_wangfujing_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 35,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "wangfujing",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_huaxi_live_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 36,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "huaxi_live",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_xihongmen_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 34,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "xihongmen",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_happy_valley_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 35,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "happy_valley",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_songzhuang_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 36,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "songzhuang",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_blue_harbor_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 34,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "blue_harbor",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_art_798_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 35,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "art_798",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_heat_wave_shougang_park_06",
+    "domain": "weather",
+    "condition": "heat_wave",
+    "season": "summer",
+    "time_bucket": "afternoon",
+    "temperature_c": 36,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.42,
+    "travel_penalty": 0.08,
+    "area_bias_id": "shougang_park",
+    "blocked_tags": [
+      "heat_exhaustion",
+      "queue_spike"
+    ],
+    "evaluation_intents": [
+      "indoor_refuge",
+      "quick_fun",
+      "dessert_checkin"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_wangjing_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 16,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "wangjing",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_sanlitun_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 17,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "sanlitun",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_chaoyang_park_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 18,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "chaoyang_park",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_guomao_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 16,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "guomao",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_shuangjing_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 17,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "shuangjing",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_olympic_forest_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 18,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "olympic_forest",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_zhongguancun_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 16,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "zhongguancun",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_wudaokou_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 17,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "wudaokou",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_xidan_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 18,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "xidan",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_qianmen_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 16,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "qianmen",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_houhai_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 17,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "houhai",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_tongzhou_canal_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 18,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "tongzhou_canal",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_universal_resort_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 16,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "universal_resort",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_lize_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 17,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "lize",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_financial_street_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 18,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "financial_street",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_yizhuang_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 16,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "yizhuang",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_wangfujing_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 17,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "wangfujing",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_huaxi_live_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 18,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "huaxi_live",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_xihongmen_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 16,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "xihongmen",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_happy_valley_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 17,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "happy_valley",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_songzhuang_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 18,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "songzhuang",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_blue_harbor_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 16,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "blue_harbor",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_art_798_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 17,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "art_798",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_windy_shougang_park_07",
+    "domain": "weather",
+    "condition": "windy",
+    "season": "autumn",
+    "time_bucket": "afternoon",
+    "temperature_c": 18,
+    "precipitation_mm": 0,
+    "wind_level": "high",
+    "outdoor_penalty": 0.26,
+    "travel_penalty": 0.05,
+    "area_bias_id": "shougang_park",
+    "blocked_tags": [
+      "windy_exposure"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_wangjing_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 4,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "wangjing",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_sanlitun_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 5,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "sanlitun",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_chaoyang_park_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 6,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "chaoyang_park",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_guomao_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 4,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "guomao",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_shuangjing_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 5,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "shuangjing",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_olympic_forest_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 6,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "olympic_forest",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_zhongguancun_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 4,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "zhongguancun",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_wudaokou_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 5,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "wudaokou",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_xidan_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 6,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "xidan",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_qianmen_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 4,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "qianmen",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_houhai_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 5,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "houhai",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_tongzhou_canal_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 6,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "tongzhou_canal",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_universal_resort_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 4,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "universal_resort",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_lize_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 5,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "lize",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_financial_street_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 6,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "financial_street",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_yizhuang_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 4,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "yizhuang",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_wangfujing_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 5,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "wangfujing",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_huaxi_live_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 6,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "huaxi_live",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_xihongmen_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 4,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "xihongmen",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_happy_valley_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 5,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "happy_valley",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_songzhuang_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 6,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "songzhuang",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_blue_harbor_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 4,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "blue_harbor",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_art_798_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 5,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "art_798",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_haze_shougang_park_08",
+    "domain": "weather",
+    "condition": "haze",
+    "season": "winter",
+    "time_bucket": "afternoon",
+    "temperature_c": 6,
+    "precipitation_mm": 0,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.3,
+    "travel_penalty": 0.06,
+    "area_bias_id": "shougang_park",
+    "blocked_tags": [
+      "outdoor_air_quality"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_wangjing_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -3,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "wangjing",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_sanlitun_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -2,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "sanlitun",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_chaoyang_park_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -1,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "chaoyang_park",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_guomao_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -3,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "guomao",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_shuangjing_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -2,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "shuangjing",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_olympic_forest_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -1,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "olympic_forest",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_zhongguancun_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -3,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "zhongguancun",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_wudaokou_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -2,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "wudaokou",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_xidan_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -1,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "xidan",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_qianmen_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -3,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "qianmen",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_houhai_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -2,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "houhai",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_tongzhou_canal_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -1,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "tongzhou_canal",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_universal_resort_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -3,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "universal_resort",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_lize_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -2,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "lize",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_financial_street_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -1,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "financial_street",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_yizhuang_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -3,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "yizhuang",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_wangfujing_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -2,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "wangfujing",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_huaxi_live_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -1,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "huaxi_live",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_xihongmen_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -3,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "xihongmen",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_happy_valley_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -2,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "happy_valley",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_songzhuang_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -1,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "songzhuang",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_blue_harbor_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -3,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "blue_harbor",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_art_798_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -2,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "art_798",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_snow_shougang_park_09",
+    "domain": "weather",
+    "condition": "snow",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": -1,
+    "precipitation_mm": 6,
+    "wind_level": "mid",
+    "outdoor_penalty": 0.5,
+    "travel_penalty": 0.25,
+    "area_bias_id": "shougang_park",
+    "blocked_tags": [
+      "route_detour",
+      "parking_tight"
+    ],
+    "evaluation_intents": [
+      "rainy_indoor_backup",
+      "one_stop_inside",
+      "late_arrival"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_wangjing_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 0,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "wangjing",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_sanlitun_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 1,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "sanlitun",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_chaoyang_park_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 2,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "chaoyang_park",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_guomao_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 0,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "guomao",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_shuangjing_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 1,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "shuangjing",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_olympic_forest_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 2,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "olympic_forest",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_zhongguancun_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 0,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "zhongguancun",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_wudaokou_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 1,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "wudaokou",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_xidan_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 2,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "xidan",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_qianmen_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 0,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "qianmen",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_houhai_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 1,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "houhai",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_tongzhou_canal_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 2,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "tongzhou_canal",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_universal_resort_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 0,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "universal_resort",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_lize_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 1,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "lize",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_financial_street_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 2,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "financial_street",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_yizhuang_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 0,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "yizhuang",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_wangfujing_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 1,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "wangfujing",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_huaxi_live_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 2,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "huaxi_live",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_xihongmen_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 0,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "xihongmen",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_happy_valley_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 1,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "happy_valley",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_songzhuang_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 2,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "songzhuang",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_blue_harbor_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 0,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "blue_harbor",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_art_798_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 1,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "art_798",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_cold_clear_shougang_park_10",
+    "domain": "weather",
+    "condition": "cold_clear",
+    "season": "winter",
+    "time_bucket": "evening",
+    "temperature_c": 2,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.2,
+    "travel_penalty": 0.05,
+    "area_bias_id": "shougang_park",
+    "blocked_tags": [
+      "outdoor_cold_penalty"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_wangjing_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 12,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "wangjing",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_sanlitun_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 13,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "sanlitun",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_chaoyang_park_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 14,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "chaoyang_park",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_guomao_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 12,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "guomao",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_shuangjing_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 13,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "shuangjing",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_olympic_forest_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 14,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "olympic_forest",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_zhongguancun_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 12,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "zhongguancun",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_wudaokou_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 13,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "wudaokou",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_xidan_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 14,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "xidan",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_qianmen_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 12,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "qianmen",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_houhai_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 13,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "houhai",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_tongzhou_canal_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 14,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "tongzhou_canal",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_universal_resort_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 12,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "universal_resort",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_lize_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 13,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "lize",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_financial_street_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 14,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "financial_street",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_yizhuang_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 12,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "yizhuang",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_wangfujing_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 13,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "wangfujing",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_huaxi_live_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 14,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "huaxi_live",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_xihongmen_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 12,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "xihongmen",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_happy_valley_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 13,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "happy_valley",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_songzhuang_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 14,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "songzhuang",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_blue_harbor_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 12,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "blue_harbor",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_art_798_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 13,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "art_798",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_night_clear_shougang_park_11",
+    "domain": "weather",
+    "condition": "night_clear",
+    "season": "autumn",
+    "time_bucket": "night",
+    "temperature_c": 14,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.1,
+    "travel_penalty": 0.0,
+    "area_bias_id": "shougang_park",
+    "blocked_tags": [
+      "late_night_gap"
+    ],
+    "evaluation_intents": [
+      "citywalk_photo",
+      "half_day_plan",
+      "date_walk"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_wangjing_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 19,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "wangjing",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_sanlitun_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 20,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "sanlitun",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_chaoyang_park_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 21,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "chaoyang_park",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_guomao_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 19,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "guomao",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_shuangjing_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 20,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "shuangjing",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_olympic_forest_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 21,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "olympic_forest",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_zhongguancun_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 19,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "zhongguancun",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_wudaokou_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 20,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "wudaokou",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_xidan_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 21,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "xidan",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_qianmen_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 19,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "qianmen",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_houhai_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 20,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "houhai",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_tongzhou_canal_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 21,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "tongzhou_canal",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_universal_resort_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 19,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "universal_resort",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_lize_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 20,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "lize",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_financial_street_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 21,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "financial_street",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_yizhuang_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 19,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "yizhuang",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_wangfujing_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 20,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "wangfujing",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_huaxi_live_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 21,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "huaxi_live",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_xihongmen_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 19,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "xihongmen",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_happy_valley_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 20,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "happy_valley",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_songzhuang_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 21,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "songzhuang",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_blue_harbor_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 19,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "blue_harbor",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_art_798_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 20,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "art_798",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  },
+  {
+    "weather_id": "weather_weekend_peak_shougang_park_12",
+    "domain": "weather",
+    "condition": "weekend_peak",
+    "season": "all",
+    "time_bucket": "night",
+    "temperature_c": 21,
+    "precipitation_mm": 0,
+    "wind_level": "low",
+    "outdoor_penalty": 0.0,
+    "travel_penalty": 0.18,
+    "area_bias_id": "shougang_park",
+    "blocked_tags": [
+      "queue_spike",
+      "weekend_crowd",
+      "song_queue_delay"
+    ],
+    "evaluation_intents": [
+      "anti_queue_screening",
+      "low_budget_friends",
+      "family_full_day"
+    ]
+  }
+]
